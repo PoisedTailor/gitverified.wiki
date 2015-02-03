@@ -5,7 +5,7 @@
 * Have section for favorite/best repos that demonstrate skills
 * Add more stats: followers, stars, organizations, etc
 * Flesh out messaging system
-* Add/remove skills on C3 manual
+* Add/remove skills on C3 manually
 * About page
 * Set location
 * Set contact information  
