@@ -11,7 +11,8 @@
 * Add/remove skills on C3 manually
 * About page
 * Set location
-* Set contact information  
+* Set contact information 
+http://www.sourcecon.com/news/2014/01/21/the-complete-guide-to-recruiting-and-sourcing-candidates-on-github/ 
 
 ## Concepts
 * Social network
