@@ -1,5 +1,15 @@
 # Some of our brainstorming ideas for expansion
 
+## Legacy ideas
+* Treat it as a resume based on Github
+* Have section for favorite/best repos that demonstrate skills
+* Add more stats: followers, stars, organizations, etc
+* Flesh out messaging system
+* Add/remove skills on C3 manual
+* About page
+* Set location
+* Set contact information  
+
 ## Concepts
 * Social network
 * Way to meet someone from linkedin
