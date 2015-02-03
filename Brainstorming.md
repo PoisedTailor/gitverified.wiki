@@ -1,9 +1,10 @@
 # Some of our brainstorming ideas for expansion
 
 ## Legacy ideas
-* Treat it as a resume based on Github
+* Treat it as a resume based on Github, eliminate subjectiveness as much as possible
 * Have section for favorite/best repos that demonstrate skills
 * Add more stats: followers, stars, organizations, etc
+* Add graphs to show timeline of when which languages were written
 * Flesh out messaging system
 * Add/remove skills on C3 manually
 * About page
