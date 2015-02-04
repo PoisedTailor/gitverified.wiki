@@ -13,6 +13,7 @@
 * Set location
 * Set contact information 
 http://www.sourcecon.com/news/2014/01/21/the-complete-guide-to-recruiting-and-sourcing-candidates-on-github/ 
+https://gigaom.com/2011/01/31/the-race-to-create-a-web-of-reputation/
 
 ## Concepts
 * Social network
