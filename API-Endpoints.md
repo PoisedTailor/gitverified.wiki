@@ -1,2 +1,2 @@
-# /pub/:username
+### /pub/:username
 get public user data 
