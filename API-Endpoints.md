@@ -1,8 +1,8 @@
-### /pub/:username
-get public user data 
+### `/pub/:username`
+* get public user data 
 
-* ### * /pub/:username/:data
-post user data (AUTHENTICATED)
+_### * `/pub/:username/:data_`
+* post user data (AUTHENTICATED)
 
-### /pub/:username/repos
-get user repo data 
+### `/pub/:username/repos`
+* get user repo data 
