@@ -1,7 +1,7 @@
 #### `/pub/:username`
 * get public user data 
 
-_#### `/pub/:username/:data`_
+#### `/pub/:username/:data`
 * post user data (AUTHENTICATED)
 
 #### `/pub/:username/repos`
